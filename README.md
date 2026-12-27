@@ -198,4 +198,10 @@ More Q&A: [docs/faq.md](docs/faq.md)
 
 ---
 
+## 相关项目
+
+- [NAI 图片 EXIF 一键复现脚本生成器](https://github.com/123wammq-rgb/nai-exif-repro) —— 下载到的 NovelAI 图想自己复现？读出图里的全部参数，自动生成填个 Key 就能出图的脚本，和本指南配套使用。
+
+---
+
 *示例服务：Shaulaapi（https://shaulaapi.com）—— NovelAI + LLM API 中转，支付宝/微信充值。本仓库是接入教程，接口地址与模型以服务商控制台实时列表为准。*
